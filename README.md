@@ -27,10 +27,11 @@ Atuo com foco em **Infraestrutura, Redes, Cibersegurança e Robótica**, combina
 
 | Projeto | Área / Tecnologias | Descrição |
 | :--- | :--- | :--- |
-| [TCD - Algoritmos II](https://github.com/henriqueesant0s/TCD-ALGORITMOS-II) | `C` | Implementação e análise de desempenho de algoritmos de busca e ordenação. |
-| [Laboratórios de Algoritmos II](https://github.com/henriqueesant0s/ALGORITMOS-II-LABORATORIOS) | `C` | Exercícios práticos de ponteiros, alocação dinâmica e bibliotecas modulares. |
-| [APP Sistema de Estoque](https://github.com/heitor-castro/APP-Sistema-Estoque) | `Java` `Swing` `MySQL` | Sistema desktop para gerenciamento e consulta de estoque em equipe. |
-| [Minicurso Git](https://github.com/henriqueesant0s/Minicurso-Git) | `Git` `C` | Fluxos de versionamento, branches, merges e resolução de conflitos. |
+| [Projeto Sentinela (MonteBot)](https://github.com/MonteBot/Projeto-Sentinela) | `Python` `OpenCV` `Flask` `C++` `Arduino` | Torre sentinela automatizada Pan/Tilt com visão computacional, reconhecimento facial e controle embarcado (Raspberry Pi + Arduino Nano). |
+| [Primal Hunt — Roblox](https://github.com/henriqueesant0s/Primal-Hunt---Game-Roblox) | `Luau` `Python` `Blender` | Jogo assimétrico 4v1 de caça e sobrevivência no Roblox Studio com pipeline 3D procedural em Blender/Python. |
+| [APP Sistema de Estoque](https://github.com/heitor-castro/APP-Sistema-Estoque) | `Java` `Swing` `MySQL` | Sistema desktop para gerenciamento e consulta de estoque em equipe com arquitetura MVC/DAO. |
+| [TMS - Atividades](https://github.com/henriqueesant0s/tms-atividades) | `Java` `JUnit` | Atividades de Testes e Manutenção de Software (UFU), cobrindo TDD, JUnit, dublês de teste e refatoração. |
+| [TCD - Algoritmos II](https://github.com/henriqueesant0s/TCD-ALGORITMOS-II) | `C` | Implementação e análise de desempenho de algoritmos de busca e ordenação em arquivos. |
 
 ---
 
